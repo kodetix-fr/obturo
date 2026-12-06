@@ -6,6 +6,8 @@ Notable changes to Obturo. The format follows
 
 ## [Unreleased]
 
+## [0.3.1] - 2026-12-06
+
 ### Changed
 
 - **An imported PNG keeps no metadata**: its text, EXIF and time chunks are left out when it is added (the pixels and the
@@ -233,7 +235,8 @@ First release.
 - Three permissions only (`activeTab`, `scripting`, `contextMenus`), no access to
   websites, no `unlimitedStorage`, no network request, no remote code.
 
-[Unreleased]: https://github.com/kodetix-fr/obturo/compare/v0.3.0...HEAD
+[Unreleased]: https://github.com/kodetix-fr/obturo/compare/v0.3.1...HEAD
+[0.3.1]: https://github.com/kodetix-fr/obturo/compare/v0.3.0...v0.3.1
 [0.3.0]: https://github.com/kodetix-fr/obturo/compare/v0.2.1...v0.3.0
 [0.2.1]: https://github.com/kodetix-fr/obturo/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/kodetix-fr/obturo/compare/v0.1.0...v0.2.0
